@@ -9,6 +9,6 @@
       3. Uniform-Cost Search.
       4. A-Star.
 2. The second game is 'Tic Tac Toe':
-   - You can play either with another person.
-   - Or you can play with the computer.
-   - The computer uses Minimax algorithm to maximize the opportunity of winning against the player.
+  - You can play either with another person.
+  - Or you can play with the computer.
+  - The computer uses Minimax algorithm to maximize the opportunity of winning against the player.
